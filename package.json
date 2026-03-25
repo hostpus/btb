@@ -1,0 +1,29 @@
+{
+  "name": "binance-openclaw-trader",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Modular Binance trading bot built on OpenClaw Skills architecture",
+  "main": "src/orchestrator.mjs",
+  "scripts": {
+    "start": "node src/orchestrator.mjs",
+    "test": "node tests/dry-run.mjs",
+    "backtest": "node src/backtester.mjs",
+    "optimize": "node src/optimizer.mjs",
+    "download-history": "node scripts/download-history.mjs",
+    "dry-run": "DRY_RUN=true node tests/dry-run.mjs",
+    "dry-run:win": "set DRY_RUN=true && node tests/dry-run.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "pino": "^9.6.0",
+    "pino-pretty": "^13.0.0",
+    "ws": "^8.18.0"
+  },
+  "optionalDependencies": {
+    "better-sqlite3": "^11.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "private": true
+}
